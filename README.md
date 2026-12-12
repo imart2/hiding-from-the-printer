@@ -6,11 +6,16 @@
 
 A tiny Python program that writes one Wi-Fi router's excuse for dropping the connection to `/output/entry.txt`.
 
+The router is not down. It is in hiding, and the printer knows why.
+
 ## Run it
 
 ```sh
 python3 main.py
 ```
+
+It validates the gate first: one line, at most 200 characters,
+plain English ASCII, no padding spaces.
 
 ---
 
