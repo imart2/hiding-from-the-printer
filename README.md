@@ -7,6 +7,8 @@
 A tiny Python program that writes one Wi-Fi router's excuse for dropping the connection to `/output/entry.txt`.
 
 The router is not down. It is in hiding, and the printer knows why.
+Three times today the printer found it, and three times was enough.
+Every dropped connection has a culprit; this one has a paper tray.
 
 ## Run it
 
