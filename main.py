@@ -1,8 +1,8 @@
-"""Write one entry line to /output/entry.txt."""
+"""Write one Wi-Fi router's excuse to /output/entry.txt."""
 
 import os
 
-LINE = 'I am not down; I am hiding from the printer, which has found me three times today.'
+LINE = "I am not down; I am hiding from the printer, which has found me three times today."
 
 
 def validate(line: str) -> str:
@@ -16,6 +16,7 @@ def validate(line: str) -> str:
 
 
 def main() -> None:
+    # The excuse is the whole entry: the router speaks for itself.
     validate(LINE)
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as handle:
